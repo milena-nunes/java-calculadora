@@ -1,15 +1,22 @@
 
 public class Calcular {
-     public int somar(int a, int b) {
+     public float somar(float a, float b) {
         return a + b;
     }
-    public int subtrair(int a, int b) {
+    public float subtrair(float a, float b) {
         return a - b; 
     }
-    public int multiplicar(int a, int b) {
+    public float multiplicar(float a, float b) {
         return a * b; 
     }
-    public int dividir(int a, int b) {
+    public float dividir(float a, float b) {
         return a / b; 
     }
+    public double raiz(float a) {
+        return Math.sqrt(a);
+    }
+    public float porcentagem(float a, float b) {
+        return (a / 100.0f) * b;
+    }
+
 }
